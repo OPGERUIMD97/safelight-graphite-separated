@@ -1,7 +1,7 @@
 {
   "id": "theme-graphite-separated",
   "name": "Graphite Separated Theme",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Cool graphite theme for Safelight. Blue-grey headers, a cyan accent, a teal slider and a cooler grey around the photo.",
   "author": "OPGERUIMD97",
   "main": "index.js",
